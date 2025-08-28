@@ -1,0 +1,136 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.fa-fa-header a  {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    font-size: 25px;
+    letter-spacing: 6px;
+
+}
+
+.fa-fa-2header a {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.fa-fa-2header {
+    position: absolute;
+    top: 0%;
+    left: 1130px;
+    word-spacing: 20px;
+    font-size: 23px;
+    letter-spacing: 6px;
+}
+
+.fa-fa-heading {
+    position: absolute;
+    top: 0%;
+    left: 290px;
+    margin: 400px;
+    color: white;
+    letter-spacing: 6px;
+}
+
+.f2-f2-heading {
+    margin: 30px;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+}
+
+.item {
+    height: auto;
+    object-fit: cover;
+    background-color: black;  
+    color: white;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 14px;
+    border-radius: 5px;
+    letter-spacing: 4px;
+    
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+    margin-left: 35px;
+    margin: 40px;
+    
+}
+
+.column {
+    line-height: 1.5;
+}
+
+#fa-fa-contact {
+    padding: 5px 5px 5px 5px ;
+    color: black;
+    width: 350px;
+    border: none;
+}
+
+.fa-fa-form input {
+    margin: 10px;
+}
+
+#Name {
+    width: 1500px;
+    padding: 10px 10px 10px 10px ;
+}
+#Name:hover {
+    background-color: aliceblue;
+}
+
+#Email {
+    width: 1500px;
+    padding: 10px 10px 10px 10px ;
+}
+
+#Subject {
+    width: 1500px;
+    padding: 10px 10px 10px 10px ;
+}
+
+#Comment {
+    width: 1500px;
+    padding: 10px 10px 10px 10px ;
+}
+
+.SEND-MASSAGE{
+    padding: 10px 10px 10px 10px ;
+    background-color: black;
+    width: 350px;
+    color: white;
+    border: none;
+}
+
+.fa-fa-list-image {
+    margin: 20px;
+}
+  
+  #footer-content {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 60px;
+}
+
+a {
+    color: white;
+}
+
+
+  
+
